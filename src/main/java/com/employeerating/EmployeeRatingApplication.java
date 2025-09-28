@@ -31,7 +31,7 @@ public class EmployeeRatingApplication extends SpringBootServletInitializer {
 
     public static void main(String[] args) throws IOException {
         SpringApplication.run(EmployeeRatingApplication.class, args);
-
+        System.out.println("Ranjit");
 
 //        List<Employee> employees = new ArrayList<>();
 //
